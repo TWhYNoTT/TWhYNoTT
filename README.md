@@ -139,6 +139,17 @@ Interactive Three.js (`R3F`) + Leaflet 3D stockpile sculptor with `.NET 9` API, 
 
 ---
 
+## 🏛️ End-to-End Systems Architecture
+
+```mermaid
+flowchart LR
+    A["Clients & UIs<br/>React 19 • Next.js • Angular<br/>React Native • Flutter • Qt6/C++ • Electron"] --> B["Backend & APIs<br/>.NET 8–10 • Laravel 8–12<br/>Node.js / Express • Python FastAPI"]
+    B --> C["Real-Time, VoIP & AI<br/>Telnyx • Twilio • WebRTC / SIP<br/>OpenAI • Claude • Whisper • Puppeteer"]
+    B --> D["Data & Cloud Infra<br/>SQL Server • MySQL • PostgreSQL • Redis<br/>Docker • Traefik TLS • Cloudflare R2"]
+```
+
+---
+
 ## 🛠️ Core Technical Stack
 
 <div align="center">
