@@ -133,7 +133,7 @@ Interactive Three.js (`R3F`) + Leaflet 3D stockpile sculptor with `.NET 9` API, 
 - **Desktop & Browser Automation:** Offline **Electron 28 + `sql.js`** Arabic POS/Inventory app · `.NET 6` + Chrome MV3 booking/checkout automation · Chrome MV3 API Mock extension · `PyMuPDF` automated form filler/signer.
 - **E-Commerce & CMS:** Custom **Shopify OS 2.0 Liquid** themes · **Salla** Twig/CSS/JS storefronts · Custom **WooCommerce** smart shipping plugin · **Home-Services**, **Auto Detailing**, and **Solar** Laravel 9 service & Stripe portals.
 - **Analytics, EdTech & Utilities:** **Attendance & HR** (`.NET 9 + React`) · **NDT Inspector Certification** portal (`.NET 8`) · **US States D3/Recharts & Pandas** analytics · **Chemistry Stoichiometry** React/TS simulators · **Cloud Cost Calculator** · **Saudi Geo Visualizer** · **Self-Hosted Chatwoot & LibreTranslate**.
-- 🔗 **View all 47+ projects with filters & NDA-safe architecture case studies:** [abdoabudeif.me](https://abdoabudeif.me)
+- 🔗 **View all 47+ projects with filters & case studies:** [abdoabudeif.me](https://abdoabudeif.me)
 
 </details>
 
