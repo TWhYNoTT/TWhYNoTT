@@ -70,57 +70,57 @@ Business operations hub and multi-market web platform featuring secure client on
 </td>
 <td width="50%" valign="top">
 
-### [4. 💅 Multi-Portal Booking Marketplace](https://abdoabudeif.me/case-studies/multi-portal-saas-marketplace.html)
+### [4. 🛍️ Social Commerce & Live-Streaming Super-App](https://abdoabudeif.me/case-studies/social-commerce-superapp.html)
+All-in-one bilingual super-app uniting multi-vendor e-commerce, service booking, social feeds, stories, live streaming with virtual gifts, real-time chat, digital wallets, affiliates & 3 Filament portals (Admin, Merchant, Provider).
+<br/><sub><code>Laravel 12</code> <code>Filament v3</code> <code>Livewire</code> <code>Pusher</code> <code>Moyasar</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [5. 💅 Multi-Portal Booking Marketplace](https://abdoabudeif.me/case-studies/multi-portal-saas-marketplace.html)
 Enterprise multi-role booking ecosystem connecting customers, staff, business owners, and administrators across three web portals and a bilingual mobile app.
 <br/><sub><code>.NET 10</code> <code>React</code> <code>React Native</code> <code>SignalR</code> <code>TypeScript</code></sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### [5. 🎬 Multi-Language AI Video Platform](https://abdoabudeif.me)
+### [6. 🎬 Multi-Language AI Video Platform](https://abdoabudeif.me)
 Cloud-based AI media platform automating multi-language educational video creation, voice synthesis, and rendering with a modern web management studio.
 <br/><sub><code>.NET 9</code> <code>Angular</code> <code>OpenAI</code> <code>FFmpeg</code> <code>Docker</code></sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### [6. 🛒 Offline-First Mobile POS & Sync](https://abdoabudeif.me)
+### [7. 🛒 Offline-First Mobile POS & Sync](https://abdoabudeif.me)
 Cross-platform mobile retail POS and inventory application engineered for offline reliability, receipt printing, accounting ledgers, and automated cloud backup.
 <br/><sub><code>Flutter</code> <code>Dart</code> <code>.NET 9</code> <code>MySQL</code> <code>Docker</code></sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### [7. 💬 Omnichannel Messaging & IVR](https://abdoabudeif.me)
+### [8. 💬 Omnichannel Messaging & IVR](https://abdoabudeif.me)
 Business messaging and telephony suites supporting automated customer campaigns, team inboxes, digital receipt capture, and multi-channel communications.
 <br/><sub><code>.NET 8</code> <code>Laravel</code> <code>React</code> <code>Twilio</code> <code>WhatsApp</code></sub>
 
 </td>
-<td width="50%" valign="top">
-
-### [8. 🏛️ Gov, PropTech, Health & Logistics](https://abdoabudeif.me)
-Regional enterprise platforms delivered across public-sector services, real estate management, bilingual event portals, clinical lab systems, shipping, and consulting.
-<br/><sub><code>.NET 8/9</code> <code>ASP.NET MVC</code> <code>Laravel</code> <code>React</code> <code>SQL Server</code></sub>
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [9. 🎙️ AI Audio Transcriber & DB Sync](https://abdoabudeif.me)
-Browser extension for real-time AI speech transcription paired with enterprise desktop utilities for reliable cross-database synchronization.
-<br/><sub><code>Chrome MV3</code> <code>FastAPI</code> <code>Whisper</code> <code>.NET 8</code> <code>SQL</code></sub>
+### [9. 🏛️ Gov, PropTech, Health & Logistics](https://abdoabudeif.me)
+Regional enterprise platforms delivered across public-sector services, real estate management, bilingual event portals, clinical lab systems, shipping, and consulting.
+<br/><sub><code>.NET 8/9</code> <code>ASP.NET MVC</code> <code>Laravel</code> <code>React</code> <code>SQL Server</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [10. 🧊 3D Visualizers, Geo-SEO & AI/ML](https://abdoabudeif.me)
-Interactive 3D browser modeling and mapping tools, local geospatial SEO analytics, and machine learning apps across computer vision, NLP, and recommendations.
-<br/><sub><code>Three.js</code> <code>Leaflet</code> <code>TensorFlow</code> <code>Scikit-learn</code> <code>Streamlit</code></sub>
+### [10. 🎙️ AI Audio, DB Sync, 3D & AI/ML](https://abdoabudeif.me)
+Chrome MV3 live Whisper AI transcriber, enterprise SQL sync tools, interactive Three.js 3D visualizers, local Geo-Grid SEO heatmaps, and TensorFlow/Scikit-learn ML apps.
+<br/><sub><code>FastAPI</code> <code>Whisper</code> <code>Three.js</code> <code>TensorFlow</code> <code>.NET 8</code></sub>
 
 </td>
 </tr>
@@ -167,7 +167,7 @@ flowchart LR
 
 | Domain | Technologies & Production Tools |
 | :--- | :--- |
-| **Backend & APIs** | `C#` · `ASP.NET Core (.NET 6–10)` · `EF Core` · `MediatR / CQRS` · `SignalR` · `Hangfire` · `PHP / Laravel (8–12)` · `Node.js / Express 5` · `Socket.IO` · `Python / FastAPI / Flask` · `REST & GraphQL` · `Multi-Tenancy` |
+| **Backend & APIs** | `C#` · `ASP.NET Core (.NET 6–10)` · `EF Core` · `MediatR / CQRS` · `SignalR` · `Hangfire` · `PHP / Laravel (8–12)` · `Filament v3` · `Livewire` · `Node.js / Express 5` · `Socket.IO` · `Python / FastAPI / Flask` · `REST & GraphQL` · `Multi-Tenancy` |
 | **Frontend & 3D** | `React 18/19` · `TypeScript` · `Angular` · `Next.js` · `Vite` · `Vue 3 / Inertia.js` · `Tailwind CSS` · `Redux Toolkit` · `Zustand` · `Blazor` · `Three.js / R3F` · `Leaflet` · `D3.js / Recharts` · `RTL / i18n` |
 | **Mobile & Desktop** | `React Native (Expo)` · `NativeWind` · `MMKV` · `Kotlin Android Services` · `Flutter / Dart` · `Hive` · `C++17 / Qt 6.8 / QML` · `Electron` · `C# WinForms` · `Chrome Extensions (MV3)` |
 | **VoIP, AI/ML & Media** | `Telnyx` · `Twilio` · `WebRTC` · `SIP / RTP` · `FCM` · `OpenAI (GPT-4o / Vision)` · `Anthropic Claude` · `TensorFlow / Keras` · `Scikit-learn` · `Faster-Whisper` · `PyTorch` · `YOLO11` · `Json2Video` · `FFmpeg` · `PyMuPDF` |
