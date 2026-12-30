@@ -6,8 +6,8 @@
 <!-- Theme-Aware Animated Typing Subtitle -->
 <a href="https://abdoabudeif.me">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=40&lines=Architecting+47%2B+Production+Web%2C+Mobile%2C+VoIP+%26+AI+Systems;.NET+9%2F10+%E2%80%A2+Laravel+10%2F12+%E2%80%A2+React+19+%E2%80%A2+React+Native+%E2%80%A2+Flutter;Telnyx+%26+Twilio+VoIP+%E2%80%A2+OpenAI+%26+Claude+%E2%80%A2+Docker+%26+Traefik;6%2B+Years+Experience+%E2%80%A2+100%25+5.0%E2%98%85+Upwork+%E2%80%A2+3%2C255%2B+Commits%2Fyr" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=0369A1&center=true&vCenter=true&width=760&height=40&lines=Architecting+47%2B+Production+Web%2C+Mobile%2C+VoIP+%26+AI+Systems;.NET+9%2F10+%E2%80%A2+Laravel+10%2F12+%E2%80%A2+React+19+%E2%80%A2+React+Native+%E2%80%A2+Flutter;Telnyx+%26+Twilio+VoIP+%E2%80%A2+OpenAI+%26+Claude+%E2%80%A2+Docker+%26+Traefik;6%2B+Years+Experience+%E2%80%A2+100%25+5.0%E2%98%85+Upwork+%E2%80%A2+3%2C255%2B+Commits%2Fyr" alt="Typing Subtitle" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=40&lines=Architecting+48%2B+Production+Web%2C+Mobile%2C+VoIP+%26+AI+Systems;.NET+9%2F10+%E2%80%A2+Laravel+10%2F12+%E2%80%A2+React+19+%E2%80%A2+React+Native+%E2%80%A2+Flutter;Telnyx+%26+Twilio+VoIP+%E2%80%A2+OpenAI+%26+Claude+%E2%80%A2+Docker+%26+Traefik;6%2B+Years+Experience+%E2%80%A2+100%25+5.0%E2%98%85+Upwork+%E2%80%A2+3%2C255%2B+Commits%2Fyr" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=0369A1&center=true&vCenter=true&width=760&height=40&lines=Architecting+48%2B+Production+Web%2C+Mobile%2C+VoIP+%26+AI+Systems;.NET+9%2F10+%E2%80%A2+Laravel+10%2F12+%E2%80%A2+React+19+%E2%80%A2+React+Native+%E2%80%A2+Flutter;Telnyx+%26+Twilio+VoIP+%E2%80%A2+OpenAI+%26+Claude+%E2%80%A2+Docker+%26+Traefik;6%2B+Years+Experience+%E2%80%A2+100%25+5.0%E2%98%85+Upwork+%E2%80%A2+3%2C255%2B+Commits%2Fyr" alt="Typing Subtitle" />
   </picture>
 </a>
 
@@ -22,7 +22,7 @@
 
 <!-- Single-Row KPI Strip -->
 ![Experience](https://img.shields.io/badge/Experience-6%2B_Years-0f172a?style=flat-square&logo=clockify&logoColor=38bdf8)
-![Systems](https://img.shields.io/badge/Shipped_Systems-47%2B-0f172a?style=flat-square&logo=rocket&logoColor=38bdf8)
+![Systems](https://img.shields.io/badge/Shipped_Systems-48%2B-0f172a?style=flat-square&logo=rocket&logoColor=38bdf8)
 ![Commits](https://img.shields.io/badge/Contributions-3%2C255%2B_%2F_yr-0f172a?style=flat-square&logo=github&logoColor=38bdf8)
 ![Rating](https://img.shields.io/badge/Upwork_Rating-100%25_5.0★_(12%2F12)-0f172a?style=flat-square&logo=upwork&logoColor=22c55e)
 
@@ -37,7 +37,7 @@ I partner with **ambitious startups, digital agencies, and enterprise teams** to
 - 🔭 **Currently:** Senior Full-Stack & Mobile Engineer at **Whipp Digital** — architecting and shipping multi-tenant SaaS, cloud communications, real-time marketplaces, AI pipelines, and interactive 3D web platforms.
 - 🚀 **Why Teams Bring Me In:** Consolidate fragmented tools, eliminate repetitive manual work with AI & automation, accelerate speed-to-market, and build rock-solid systems engineered to scale across global markets (US, Europe & MENA).
 - 🎓 **Credentials:** B.Sc. Computer Science *(Very Good)* · **ITI** Full-Stack & Machine Learning Diplomas · **DEPI** Technical Instructor.
-- 🌐 **Interactive Portfolio & Case Studies:** Explore **47+ shipped systems** at **[abdoabudeif.me](https://abdoabudeif.me)**.
+- 🌐 **Interactive Portfolio & Case Studies:** Explore **48+ shipped systems** at **[abdoabudeif.me](https://abdoabudeif.me)**.
 
 ---
 
@@ -131,7 +131,7 @@ Chrome MV3 live Whisper AI transcriber, enterprise SQL sync tools, interactive T
 <br/>
 
 - **Enterprise SaaS & ERP:** Multi-tenant ERP architectures covering accounting, inventory, POS, role-based access, and regional e-invoicing.
-- **Desktop & Browser Tools:** Offline desktop inventory/POS apps (`Electron`), browser productivity extensions (`Chrome MV3`), and automated PDF/presentation generators.
+- **Mobile, Desktop & Browser Tools:** Native **Android 15 Jetpack Compose** circadian night-filter & greyscale app (`Kotlin`, `Material 3`) · Offline desktop inventory/POS apps (`Electron`) · browser productivity extensions (`Chrome MV3`) · automated PDF/presentation generators.
 - **E-Commerce & CMS:** Custom `Shopify`, `Salla`, and `WooCommerce` themes/plugins plus service-business web portals with payment integration.
 - **Analytics, EdTech & Utilities:** HR & attendance dashboards, certification portals, interactive data analytics, educational simulators, and cloud utilities.
 - 🔗 **Browse all 47+ projects & case studies:** [abdoabudeif.me](https://abdoabudeif.me)
@@ -169,7 +169,7 @@ flowchart LR
 | :--- | :--- |
 | **Backend & APIs** | `C#` · `ASP.NET Core (.NET 6–10)` · `EF Core` · `MediatR / CQRS` · `SignalR` · `Hangfire` · `PHP / Laravel (8–12)` · `Filament v3` · `Livewire` · `Node.js / Express 5` · `Socket.IO` · `Python / FastAPI / Flask` · `REST & GraphQL` · `Multi-Tenancy` |
 | **Frontend & 3D** | `React 18/19` · `TypeScript` · `Angular` · `Next.js` · `Vite` · `Vue 3 / Inertia.js` · `Tailwind CSS` · `Redux Toolkit` · `Zustand` · `Blazor` · `Three.js / R3F` · `Leaflet` · `D3.js / Recharts` · `RTL / i18n` |
-| **Mobile & Desktop** | `React Native (Expo)` · `NativeWind` · `MMKV` · `Kotlin Android Services` · `Flutter / Dart` · `Hive` · `C++17 / Qt 6.8 / QML` · `Electron` · `C# WinForms` · `Chrome Extensions (MV3)` |
+| **Mobile & Desktop** | `React Native (Expo)` · `NativeWind` · `MMKV` · `Kotlin / Jetpack Compose (Material 3)` · `Flutter / Dart` · `Hive` · `C++17 / Qt 6.8 / QML` · `Electron` · `C# WinForms` · `Chrome Extensions (MV3)` |
 | **VoIP, AI/ML & Media** | `Telnyx` · `Twilio` · `WebRTC` · `SIP / RTP` · `FCM` · `OpenAI (GPT-4o / Vision)` · `Anthropic Claude` · `TensorFlow / Keras` · `Scikit-learn` · `Faster-Whisper` · `PyTorch` · `YOLO11` · `Json2Video` · `FFmpeg` · `PyMuPDF` |
 | **Automation & Integrations** | `Puppeteer` · `Playwright` · `Stripe` · `Meta Pixel & CAPI` · `WhatsApp API` · `Respond.io` · `Chatwoot` · `Zammad` · `Shopify Liquid` · `Salla / Zid / ZATCA` · `WooCommerce` |
 | **Data & DevOps** | `SQL Server` · `MySQL 8` · `PostgreSQL (pgvector)` · `MongoDB` · `Redis` · `SQLite` · `Docker / Compose` · `Traefik (TLS)` · `Portainer` · `Nginx` · `Cloudflare R2` · `AWS` · `Azure DevOps` · `GitHub Actions` |
