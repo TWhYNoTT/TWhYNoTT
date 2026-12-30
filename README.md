@@ -32,11 +32,12 @@
 
 ## ⚡ About Me
 
-I own the **entire software engineering lifecycle** — from scalable backend architecture and modern web, mobile, and desktop interfaces to real-time communications, AI integrations, and containerized cloud deployments.
+I help **startups, agencies, and enterprise teams** turn complex business requirements into reliable, revenue-generating software — owning the full lifecycle from product architecture and scalable APIs to web, mobile, desktop apps, AI automation, and cloud delivery.
 
-- 🔭 **Currently:** Senior Full-Stack & Mobile Engineer at **Whipp Digital** — building production web, mobile, desktop, VoIP, and AI platforms.
+- 🔭 **Currently:** Senior Full-Stack & Mobile Engineer at **Whipp Digital** — leading end-to-end delivery across multi-tenant SaaS, cloud communications, real-time marketplaces, AI workflows, and interactive 3D web platforms.
+- 📈 **Business Focus:** Consolidating fragmented tools, automating manual back-office workflows, accelerating time-to-market, and building maintainable systems ready to scale across global markets (US, Europe & MENA).
 - 🎓 **Background:** B.Sc. Computer Science *(Very Good)* · **ITI** Full-Stack & Machine Learning Diplomas · **DEPI** Technical Instructor.
-- 🌐 **Portfolio & Case Studies:** Explore **47+ shipped systems** at **[abdoabudeif.me](https://abdoabudeif.me)**.
+- 🌐 **Portfolio & Case Studies:** Explore **47+ shipped systems** and executive case studies at **[abdoabudeif.me](https://abdoabudeif.me)**.
 
 ---
 
