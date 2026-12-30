@@ -40,7 +40,7 @@ I own the **entire engineering lifecycle** — from domain modeling and multi-te
 
 ---
 
-## 🚀 Flagship Production Systems (12 Core Ecosystems)
+## 🚀 Flagship Production Systems (10 Core Ecosystems)
 
 <table>
 <tr>
@@ -69,23 +69,7 @@ Unified construction ops hub & 532-route React 19 SPA (72+ California ADU regula
 </td>
 <td width="50%" valign="top">
 
-### [4. 📈 AI Financial Intelligence & Trading](https://abdoabudeif.me)
-Automated financial-news intelligence & algorithmic trading engine scraping Seeking Alpha, ZeroHedge & analyst picks via rotating proxies, evaluating catalysts with OpenAI + Claude, and executing orders via Alpaca + SignalR/Hangfire.
-<br/><sub><code>.NET 9</code> <code>Python</code> <code>OpenAI</code> <code>Claude</code> <code>Alpaca</code></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [5. 🏭 13-Stage Industrial Facility ERP](https://abdoabudeif.me)
-Full production workflow ERP with 33+ domain services, QR/barcode tracking, live stain/repair stage timers, photo inspections, custom estimates, chemical inventory alerts, Stripe invoicing, contractor portal & Socket.IO updates.
-<br/><sub><code>Laravel 12</code> <code>Inertia v2</code> <code>React 19</code> <code>Stripe</code> <code>Socket.IO</code></sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [6. 💅 Devanza Multi-Portal Salon Platform](https://abdoabudeif.me)
+### [4. 💅 Devanza Multi-Portal Salon Platform](https://abdoabudeif.me)
 Enterprise beauty & booking marketplace with a `.NET 10` Clean Architecture API (29 controllers, MediatR, SignalR), 3 React 18/TS portals (`Owner`, `Staff`, `SuperAdmin`), and an Expo React Native customer app with Zammad support.
 <br/><sub><code>.NET 10</code> <code>MediatR</code> <code>React 18</code> <code>React Native</code> <code>SignalR</code></sub>
 
@@ -94,14 +78,14 @@ Enterprise beauty & booking marketplace with a `.NET 10` Clean Architecture API 
 <tr>
 <td width="50%" valign="top">
 
-### [7. 🎬 Language-Flip 27-Language AI Video](https://abdoabudeif.me)
+### [5. 🎬 Language-Flip 27-Language AI Video](https://abdoabudeif.me)
 Automated multi-language vocabulary video generator combining OpenAI script orchestration, parallel Azure TTS scenes, Json2Video cloud rendering, and local FFmpeg intro/outro merging with an Angular + Tailwind dashboard.
 <br/><sub><code>.NET 9</code> <code>Angular</code> <code>OpenAI</code> <code>Json2Video</code> <code>FFmpeg</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [8. 🛒 StoreSystem Offline POS & Cloud Sync](https://abdoabudeif.me)
+### [6. 🛒 StoreSystem Offline POS & Cloud Sync](https://abdoabudeif.me)
 Offline-first mobile retail POS & inventory app with local Hive storage, thermal receipt printing, cash/debt ledgers, customer/supplier invoices & stock movements — synced to a Dockerized `.NET 9` + MySQL backup/sync API.
 <br/><sub><code>Flutter</code> <code>Hive</code> <code>.NET 9</code> <code>MySQL</code> <code>Docker</code></sub>
 
@@ -110,14 +94,14 @@ Offline-first mobile retail POS & inventory app with local Hive storage, thermal
 <tr>
 <td width="50%" valign="top">
 
-### [9. 💬 Omnichannel WhatsApp, Twilio & IVR](https://abdoabudeif.me)
+### [7. 💬 Omnichannel WhatsApp, Twilio & IVR](https://abdoabudeif.me)
 Production messaging & telephony systems: `.NET 8` Twilio/WhatsApp campaign & chatbot CRM, React 18 dashboard, Arabic gold jewelry maintenance receipts with digital signatures, Laravel + Respond.io invoicing & multi-number IVR.
 <br/><sub><code>.NET 8</code> <code>Laravel</code> <code>React 18</code> <code>Twilio</code> <code>WhatsApp</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [10. 🏛️ Gov, PropTech, Hospital & Logistics](https://abdoabudeif.me)
+### [8. 🏛️ Gov, PropTech, Hospital & Logistics](https://abdoabudeif.me)
 Regional enterprise & public-sector platforms: **Saudi MOMRA Gov** municipal portal, **UAE Benaa Almostaqbal** property backend, **ADSSF** Abu Dhabi forum, **Buraydah Hospital Lab** pathology, **Royal-Track** OTP shipping & **Darb**.
 <br/><sub><code>.NET 8/9</code> <code>ASP.NET MVC</code> <code>Laravel</code> <code>React 19</code> <code>SQL Server</code></sub>
 
@@ -126,14 +110,14 @@ Regional enterprise & public-sector platforms: **Saudi MOMRA Gov** municipal por
 <tr>
 <td width="50%" valign="top">
 
-### [11. 🎙️ Whisper AI Transcriber & DB Sync](https://abdoabudeif.me)
+### [9. 🎙️ Whisper AI Transcriber & DB Sync](https://abdoabudeif.me)
 Chrome MV3 side-panel extension streaming live browser tab audio over WebSockets to a Python FastAPI + `faster-whisper` + PyTorch transcriber — alongside `.NET 8` trigger-based real-time SQL Server ↔ MySQL sync engines.
 <br/><sub><code>Chrome MV3</code> <code>FastAPI</code> <code>Whisper</code> <code>.NET 8</code> <code>SQL Server</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [12. 🧊 3D Yard, Geo-Grid SEO & AI/ML Suite](https://abdoabudeif.me)
+### [10. 🧊 3D Yard, Geo-Grid SEO & AI/ML Suite](https://abdoabudeif.me)
 Interactive Three.js (`R3F`) + Leaflet 3D stockpile sculptor with `.NET 9` API, Laravel Local SEO Google Maps Geo-Grid Heatmap + EXIF geotagger, plus TensorFlow/Keras/Scikit-learn CV, NLP, Recommendation & Prediction apps.
 <br/><sub><code>Three.js</code> <code>Leaflet</code> <code>TensorFlow</code> <code>Scikit-learn</code> <code>Streamlit</code></sub>
 
