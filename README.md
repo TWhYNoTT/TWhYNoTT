@@ -1,30 +1,30 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=210&section=header&text=Abdelrahman%20Mostafa&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Senior%20Full-Stack%2C%20Mobile%2C%20VoIP%20%26%20AI%20Systems%20Engineer&descSize=18&descAlignY=62&descColor=bae6fd&animation=fadeIn" width="100%" alt="Abdelrahman Mostafa Banner" />
+<!-- Animated Wave Header (XML-safe: no raw & in desc) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=205&section=header&text=Abdelrahman%20Mostafa&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Senior%20Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20VoIP%20%E2%80%A2%20AI%20Systems%20Engineer&descSize=17&descAlignY=63&descColor=bae6fd&animation=fadeIn" width="100%" alt="Abdelrahman Mostafa Banner" />
 
-<!-- Animated Typing Subtitle -->
+<!-- Theme-Aware Animated Typing Subtitle -->
 <a href="https://abdoabudeif.me">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=42&lines=Architecting+50%2B+Production+Web%2C+Mobile%2C+VoIP+%26+AI+Systems;.NET+9%2F10+%E2%80%A2+Laravel+10%2F12+%E2%80%A2+React+19+%E2%80%A2+React+Native+%E2%80%A2+Flutter;Telnyx+%26+Twilio+VoIP+%E2%80%A2+OpenAI+%26+Claude+%E2%80%A2+Docker+%26+Traefik;6%2B+Years+Experience+%E2%80%A2+100%25+5.0%E2%98%85+Upwork+%E2%80%A2+3%2C188%2B+Commits%2Fyr" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=40&lines=Architecting+50%2B+Production+Web%2C+Mobile%2C+VoIP+%26+AI+Systems;.NET+9%2F10+%E2%80%A2+Laravel+10%2F12+%E2%80%A2+React+19+%E2%80%A2+React+Native+%E2%80%A2+Flutter;Telnyx+%26+Twilio+VoIP+%E2%80%A2+OpenAI+%26+Claude+%E2%80%A2+Docker+%26+Traefik;6%2B+Years+Experience+%E2%80%A2+100%25+5.0%E2%98%85+Upwork+%E2%80%A2+3%2C255%2B+Commits%2Fyr" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=0369A1&center=true&vCenter=true&width=760&height=40&lines=Architecting+50%2B+Production+Web%2C+Mobile%2C+VoIP+%26+AI+Systems;.NET+9%2F10+%E2%80%A2+Laravel+10%2F12+%E2%80%A2+React+19+%E2%80%A2+React+Native+%E2%80%A2+Flutter;Telnyx+%26+Twilio+VoIP+%E2%80%A2+OpenAI+%26+Claude+%E2%80%A2+Docker+%26+Traefik;6%2B+Years+Experience+%E2%80%A2+100%25+5.0%E2%98%85+Upwork+%E2%80%A2+3%2C255%2B+Commits%2Fyr" alt="Typing Subtitle" />
+  </picture>
 </a>
 
 <br/>
 
-<!-- Primary Action & Contact Bar -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-abdoabudeif.me-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdoabudeif.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-mohamed-978817273/)
-[![Upwork](https://img.shields.io/badge/Upwork-5.0★_Top_Rated_Quality-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01448c570fc7f814d5)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-+20_112_858_2404-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201128582404)
-[![Email](https://img.shields.io/badge/Email-abdoabudeif@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdoabudeif@gmail.com)
+<!-- Single-Row Contact Bar -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdoabudeif.me-0284c7?style=flat-square&logo=googlechrome&logoColor=white)](https://abdoabudeif.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-mohamed-978817273/)
+[![Upwork](https://img.shields.io/badge/Upwork-5.0★-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01448c570fc7f814d5)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+20_112_858_2404-16a34a?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201128582404)
+[![Email](https://img.shields.io/badge/Email-abdoabudeif@gmail.com-dc2626?style=flat-square&logo=gmail&logoColor=white)](mailto:abdoabudeif@gmail.com)
 
-<br/>
-
-<!-- Key Metrics Strip -->
+<!-- Single-Row KPI Strip -->
 ![Experience](https://img.shields.io/badge/Experience-6%2B_Years-0f172a?style=flat-square&logo=clockify&logoColor=38bdf8)
-![Systems](https://img.shields.io/badge/Production_Systems-50%2B_Shipped-0f172a?style=flat-square&logo=rocket&logoColor=38bdf8)
-![Commits](https://img.shields.io/badge/Contributions-3%2C188%2B_%2F_yr-0f172a?style=flat-square&logo=github&logoColor=38bdf8)
-![Upwork](https://img.shields.io/badge/Client_Rating-100%25_5.0★_(12%2F12)-0f172a?style=flat-square&logo=upwork&logoColor=22c55e)
-![Location](https://img.shields.io/badge/Location-Cairo%2C_Egypt_(Remote_Worldwide)-0f172a?style=flat-square&logo=googlemaps&logoColor=38bdf8)
+![Systems](https://img.shields.io/badge/Shipped_Systems-50%2B-0f172a?style=flat-square&logo=rocket&logoColor=38bdf8)
+![Commits](https://img.shields.io/badge/Contributions-3%2C255%2B_%2F_yr-0f172a?style=flat-square&logo=github&logoColor=38bdf8)
+![Rating](https://img.shields.io/badge/Upwork_Rating-100%25_5.0★_(12%2F12)-0f172a?style=flat-square&logo=upwork&logoColor=22c55e)
 
 </div>
 
@@ -36,7 +36,7 @@ I own the **entire engineering lifecycle** — from domain modeling and multi-te
 
 - 🔭 **Currently:** Senior Full-Stack & Mobile Engineer at **Whipp Digital** — architecting multi-repo `.NET 9/10`, `Laravel 10/12`, `React 19`, `React Native`, `VoIP/Telnyx`, and `AI` platforms.
 - 🎓 **Background:** B.Sc. Computer Science *(Very Good)* · **ITI** Full-Stack & Machine Learning Diplomas · **DEPI** Technical Instructor.
-- 🌐 **Full Visual Showcase:** Browse all **50+ illustrated projects** with live filters at **[abdoabudeif.me](https://abdoabudeif.me)**.
+- 🌐 **Interactive Portfolio:** Browse all **50+ illustrated systems** with live search & filters at **[abdoabudeif.me](https://abdoabudeif.me)**.
 
 ---
 
@@ -46,96 +46,96 @@ I own the **entire engineering lifecycle** — from domain modeling and multi-te
 <tr>
 <td width="50%" valign="top">
 
-### 1. 📞 ZingDial VoIP, AI CRM SaaS & Softphones
-Multi-tenant cloud telephony suite with Telnyx Call Control, OpenAI voice agents, dual-channel call recording & transcription, PowerDialer, Stripe credit metering, and FCM incoming-call wakeups — paired with **Expo React Native** (`WebRTC` + `Baresip` JNI) and **C++17 / Qt 6.8 QML** custom SIP/RTP desktop softphones.
-<br/><sub><code>.NET 9</code> <code>Blazor</code> <code>SQL Server</code> <code>SignalR</code> <code>React Native</code> <code>C++/Qt6</code> <code>Telnyx</code> <code>OpenAI</code> <code>Stripe</code></sub>
+### [1. 📞 ZingDial VoIP, AI CRM & Softphones](https://abdoabudeif.me)
+Multi-tenant cloud telephony suite with Telnyx Call Control, OpenAI voice agents, dual-channel recording, PowerDialer, Stripe credit metering & FCM wakeups — plus Expo React Native (`WebRTC`/`Baresip`) and C++/Qt6 SIP softphones.
+<br/><sub><code>.NET 9</code> <code>Blazor</code> <code>React Native</code> <code>C++/Qt6</code> <code>Telnyx</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 2. 🚗 RevvBid Auto Auction & Live Bidding Engine
-High-traffic vehicle auction platform with Stripe 3DS deposit holds, GPT-4o Vision Title AI inspection, NMVTIS/Hiscox compliance, a **Node.js / Socket.IO + Puppeteer Stealth** 9-gate live bidding & prebid engine, a **.NET 9** Cloudflare R2 media syncer, and a **FastAPI + YOLO11** IAAI intelligence service.
-<br/><sub><code>Laravel 10</code> <code>Node.js</code> <code>Socket.IO</code> <code>Puppeteer</code> <code>.NET 9</code> <code>FastAPI</code> <code>YOLO11</code> <code>Redis</code> <code>Cloudflare R2</code></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 3. 🏗️ Lumina Construction, PeakADU & 360° WebGL
-Unified construction ops hub & **532-route React 19 SPA** (72+ California city ADU regulation pages, 95 floor plans), AES-256 encrypted loan portal with PIN-locked broker unlock, Meta Pixel + server-side CAPI deduplication, self-hosted WhatsApp Web gateway, and **Three.js** 360° cubemap virtual tours.
-<br/><sub><code>Laravel 10</code> <code>React 19</code> <code>TypeScript</code> <code>Three.js</code> <code>AES-256</code> <code>Meta CAPI</code> <code>WhatsApp</code> <code>Docker/Traefik</code></sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 4. 📈 AI Financial Intelligence & Auto-Trading
-Automated market-news intelligence & algorithmic trading platform scraping Seeking Alpha, ZeroHedge, and analyst picks via rotating proxies, evaluating breaking catalysts through **OpenAI + Anthropic Claude** with custom risk checks, and executing orders via **Alpaca API** with SignalR + Hangfire.
-<br/><sub><code>.NET 9</code> <code>Clean Architecture</code> <code>Python</code> <code>Playwright</code> <code>OpenAI</code> <code>Claude</code> <code>Alpaca</code> <code>Hangfire</code> <code>SignalR</code></sub>
+### [2. 🚗 RevvBid Auto Auction & Live Bidding](https://abdoabudeif.me)
+High-traffic vehicle auction platform with Stripe 3DS holds, GPT-4o Vision Title AI, NMVTIS/Hiscox compliance, Node/Socket.IO + Puppeteer Stealth 9-gate live bidding, `.NET 9` R2 media sync & FastAPI/YOLO11 IAAI intelligence.
+<br/><sub><code>Laravel 10</code> <code>Node.js</code> <code>Puppeteer</code> <code>.NET 9</code> <code>FastAPI</code></sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 5. 🏭 13-Stage Industrial Facility ERP
-Full production workflow ERP with 33+ domain services, QR/barcode tracking (`@zxing`), live stain/repair stage timers, photo inspections, custom estimates, chemical inventory alerts, Stripe invoicing, contractor portal, and real-time Socket.IO updates.
-<br/><sub><code>Laravel 12</code> <code>Inertia v2</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>Stripe</code> <code>Socket.IO</code></sub>
+### [3. 🏗️ Lumina Construction & 360° WebGL](https://abdoabudeif.me)
+Unified construction ops hub & 532-route React 19 SPA (72+ California ADU regulation pages, 95 floor plans), AES-256 encrypted loans with PIN-locked broker unlock, Meta CAPI deduplication, WhatsApp gateway & Three.js 360° tours.
+<br/><sub><code>Laravel 10</code> <code>React 19</code> <code>Three.js</code> <code>Meta CAPI</code> <code>Docker</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 6. 💅 Devanza Multi-Portal Beauty Salon Platform
-Enterprise beauty & booking marketplace featuring a **.NET 10 Clean Architecture** API (29 controllers, MediatR, SignalR, Google OAuth), **3 React 18/TS portals** (`Owner`, `Staff`, `SuperAdmin` with FullCalendar/Leaflet), and an **Expo React Native** customer app with Arabic/English i18n & Zammad support.
-<br/><sub><code>.NET 10</code> <code>EF Core 10</code> <code>MediatR</code> <code>React 18</code> <code>React Native</code> <code>NativeWind</code> <code>SignalR</code> <code>Zammad</code></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 7. 🎬 Language-Flip 27-Language AI Video Engine
-Automated multi-language vocabulary video generator combining **OpenAI** script/prompt orchestration, parallel Azure TTS scenes, **Json2Video** cloud rendering, and local **FFmpeg** intro/outro merging with an Angular + Tailwind dashboard.
-<br/><sub><code>.NET 9</code> <code>Angular</code> <code>OpenAI</code> <code>Json2Video</code> <code>FFMpegCore</code> <code>SQLite</code> <code>Docker/GHCR</code></sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 8. 🛒 StoreSystem Offline-First POS & Cloud Sync
-Offline-first mobile retail POS & inventory management app with local Hive storage, thermal receipt printing, cash/debt ledgers, customer/supplier invoices, and stock movements — synced to a Dockerized **.NET 9 + MySQL** backup & sync REST API.
-<br/><sub><code>Flutter</code> <code>Dart</code> <code>Hive</code> <code>Thermal Print</code> <code>.NET 9</code> <code>MySQL</code> <code>Docker</code></sub>
+### [4. 📈 AI Financial Intelligence & Trading](https://abdoabudeif.me)
+Automated financial-news intelligence & algorithmic trading engine scraping Seeking Alpha, ZeroHedge & analyst picks via rotating proxies, evaluating catalysts with OpenAI + Claude, and executing orders via Alpaca + SignalR/Hangfire.
+<br/><sub><code>.NET 9</code> <code>Python</code> <code>OpenAI</code> <code>Claude</code> <code>Alpaca</code></sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 9. 💬 Omnichannel WhatsApp, Twilio CRM & IVR Suite
-Production messaging & telephony systems including a **.NET 8** Twilio/WhatsApp campaign & chatbot CRM, React 18 dashboard, Arabic gold jewelry maintenance receipts with digital signatures, **Laravel + Respond.io** invoice dispatch, and multi-number Twilio IVR / bulk SMS platforms.
-<br/><sub><code>.NET 8</code> <code>Laravel 8/9</code> <code>React 18</code> <code>Twilio</code> <code>WhatsApp</code> <code>Respond.io</code> <code>OpenAI</code> <code>Pusher</code></sub>
+### [5. 🏭 13-Stage Industrial Facility ERP](https://abdoabudeif.me)
+Full production workflow ERP with 33+ domain services, QR/barcode tracking, live stain/repair stage timers, photo inspections, custom estimates, chemical inventory alerts, Stripe invoicing, contractor portal & Socket.IO updates.
+<br/><sub><code>Laravel 12</code> <code>Inertia v2</code> <code>React 19</code> <code>Stripe</code> <code>Socket.IO</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 10. 🏛️ Gov, PropTech, Healthcare & Logistics Systems
-Mission-critical regional platforms delivered for enterprise & public-sector clients: **Saudi MOMRA Gov** municipal portal (`.NET Core MVC`), **UAE Benaa Almostaqbal** property backend (`Laravel`), **ADSSF** Abu Dhabi forum portal, **Buraydah Hospital Lab** pathology system, **Royal-Track** OTP shipping, and **Darb** consultations.
-<br/><sub><code>.NET 8/9</code> <code>ASP.NET MVC</code> <code>Laravel</code> <code>React 19</code> <code>Redux Toolkit</code> <code>SQL Server</code> <code>MySQL</code></sub>
+### [6. 💅 Devanza Multi-Portal Salon Platform](https://abdoabudeif.me)
+Enterprise beauty & booking marketplace with a `.NET 10` Clean Architecture API (29 controllers, MediatR, SignalR), 3 React 18/TS portals (`Owner`, `Staff`, `SuperAdmin`), and an Expo React Native customer app with Zammad support.
+<br/><sub><code>.NET 10</code> <code>MediatR</code> <code>React 18</code> <code>React Native</code> <code>SignalR</code></sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 11. 🎙️ Whisper AI Chrome Transcriber & DB Sync Engine
-**Chrome MV3** side-panel extension streaming live browser tab audio over WebSockets to a **Python FastAPI + `faster-whisper` + PyTorch** real-time transcriber — alongside **.NET 8 WinForms** trigger-based real-time **SQL Server ↔ MySQL** replication engines with retry queues.
-<br/><sub><code>Chrome MV3</code> <code>Python</code> <code>FastAPI</code> <code>Faster-Whisper</code> <code>PyTorch</code> <code>.NET 8</code> <code>SQL Server</code> <code>MySQL</code></sub>
+### [7. 🎬 Language-Flip 27-Language AI Video](https://abdoabudeif.me)
+Automated multi-language vocabulary video generator combining OpenAI script orchestration, parallel Azure TTS scenes, Json2Video cloud rendering, and local FFmpeg intro/outro merging with an Angular + Tailwind dashboard.
+<br/><sub><code>.NET 9</code> <code>Angular</code> <code>OpenAI</code> <code>Json2Video</code> <code>FFmpeg</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 12. 🧊 3D Stockpile Yard, Geo-Grid SEO & AI/ML Suite
-Interactive **Three.js (`@react-three/fiber`) + Leaflet** 3D stockpile sculptor with `.NET 9` API, **Laravel** Local SEO Google Maps Geo-Grid Heatmap + EXIF/IPTC geotagger, plus **Computer Vision, NLP Sentiment, Recommendation & Prediction** apps built with TensorFlow, Keras, Scikit-learn, Flask & Streamlit.
-<br/><sub><code>Three.js</code> <code>R3F</code> <code>Leaflet</code> <code>TensorFlow</code> <code>Keras</code> <code>Scikit-learn</code> <code>Streamlit</code> <code>Flask</code></sub>
+### [8. 🛒 StoreSystem Offline POS & Cloud Sync](https://abdoabudeif.me)
+Offline-first mobile retail POS & inventory app with local Hive storage, thermal receipt printing, cash/debt ledgers, customer/supplier invoices & stock movements — synced to a Dockerized `.NET 9` + MySQL backup/sync API.
+<br/><sub><code>Flutter</code> <code>Hive</code> <code>.NET 9</code> <code>MySQL</code> <code>Docker</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [9. 💬 Omnichannel WhatsApp, Twilio & IVR](https://abdoabudeif.me)
+Production messaging & telephony systems: `.NET 8` Twilio/WhatsApp campaign & chatbot CRM, React 18 dashboard, Arabic gold jewelry maintenance receipts with digital signatures, Laravel + Respond.io invoicing & multi-number IVR.
+<br/><sub><code>.NET 8</code> <code>Laravel</code> <code>React 18</code> <code>Twilio</code> <code>WhatsApp</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [10. 🏛️ Gov, PropTech, Hospital & Logistics](https://abdoabudeif.me)
+Regional enterprise & public-sector platforms: **Saudi MOMRA Gov** municipal portal, **UAE Benaa Almostaqbal** property backend, **ADSSF** Abu Dhabi forum, **Buraydah Hospital Lab** pathology, **Royal-Track** OTP shipping & **Darb**.
+<br/><sub><code>.NET 8/9</code> <code>ASP.NET MVC</code> <code>Laravel</code> <code>React 19</code> <code>SQL Server</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [11. 🎙️ Whisper AI Transcriber & DB Sync](https://abdoabudeif.me)
+Chrome MV3 side-panel extension streaming live browser tab audio over WebSockets to a Python FastAPI + `faster-whisper` + PyTorch transcriber — alongside `.NET 8` trigger-based real-time SQL Server ↔ MySQL sync engines.
+<br/><sub><code>Chrome MV3</code> <code>FastAPI</code> <code>Whisper</code> <code>.NET 8</code> <code>SQL Server</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [12. 🧊 3D Yard, Geo-Grid SEO & AI/ML Suite](https://abdoabudeif.me)
+Interactive Three.js (`R3F`) + Leaflet 3D stockpile sculptor with `.NET 9` API, Laravel Local SEO Google Maps Geo-Grid Heatmap + EXIF geotagger, plus TensorFlow/Keras/Scikit-learn CV, NLP, Recommendation & Prediction apps.
+<br/><sub><code>Three.js</code> <code>Leaflet</code> <code>TensorFlow</code> <code>Scikit-learn</code> <code>Streamlit</code></sub>
 
 </td>
 </tr>
@@ -159,10 +159,11 @@ Interactive **Three.js (`@react-three/fiber`) + Leaflet** 3D stockpile sculptor 
 
 <div align="center">
 
-<!-- Visual Icon Strip -->
-<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,nodejs,express,python,fastapi,ts,react,angular,nextjs,vue,tailwind,flutter,cpp,qt,electron,threejs" alt="Core Languages & Frameworks" />
-<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,docker,nginx,aws,azure,cloudflare,git,githubactions,tensorflow,pytorch,firebase,linux" alt="Data, Cloud & AI Stack" />
+<!-- Symmetrical 3x12 Icon Grid (36 icons, perline=12, Light & Dark Adaptive) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,nodejs,express,python,fastapi,ts,react,angular,nextjs,vue,tailwind,flutter,cpp,qt,electron,threejs,vite,mysql,postgres,mongodb,redis,sqlite,docker,nginx,aws,azure,cloudflare,git,githubactions,tensorflow,pytorch,firebase,linux&perline=12&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,nodejs,express,python,fastapi,ts,react,angular,nextjs,vue,tailwind,flutter,cpp,qt,electron,threejs,vite,mysql,postgres,mongodb,redis,sqlite,docker,nginx,aws,azure,cloudflare,git,githubactions,tensorflow,pytorch,firebase,linux&perline=12&theme=light" alt="Core Technical Stack Icons" />
+</picture>
 
 </div>
 
@@ -179,11 +180,15 @@ Interactive **Three.js (`@react-three/fiber`) + Leaflet** 3D stockpile sculptor 
 
 ---
 
-## 📊 GitHub Activity & Credentials
+## 📊 Activity & Credentials
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TWhYNoTT&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=f8fafc&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+<!-- Theme-Aware GitHub Activity Graph -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TWhYNoTT&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=f8fafc&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TWhYNoTT&bg_color=ffffff&color=0369a1&line=0284c7&point=0f172a&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+</picture>
 
 </div>
 
@@ -216,11 +221,11 @@ Interactive **Three.js (`@react-three/fiber`) + Leaflet** 3D stockpile sculptor 
 
 Open to senior full-stack, mobile, VoIP, AI, and automation engagements worldwide.
 
-[![Portfolio](https://img.shields.io/badge/Explore_50%2B_Projects-abdoabudeif.me-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdoabudeif.me)
-[![WhatsApp](https://img.shields.io/badge/Chat_on_WhatsApp-+20_112_858_2404-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201128582404)
-[![Email](https://img.shields.io/badge/Email_Me-abdoabudeif@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdoabudeif@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdoabudeif.me-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdoabudeif.me)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-16a34a?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201128582404)
+[![Email](https://img.shields.io/badge/Email-Contact-dc2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdoabudeif@gmail.com)
 
 <!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e293b,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
