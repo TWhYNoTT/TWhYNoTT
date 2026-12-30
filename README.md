@@ -159,7 +159,7 @@ Interactive Three.js (`R3F`) + Leaflet 3D stockpile sculptor with `.NET 9` API, 
 | **Frontend & 3D** | `React 18/19` · `TypeScript` · `Angular` · `Next.js` · `Vite` · `Vue 3 / Inertia.js` · `Tailwind CSS` · `Redux Toolkit` · `Zustand` · `Blazor` · `Three.js / R3F` · `Leaflet` · `D3.js / Recharts` · `RTL / i18n` |
 | **Mobile & Desktop** | `React Native (Expo)` · `NativeWind` · `MMKV` · `Kotlin Android Services/JNI` · `Flutter / Dart` · `Hive` · `C++17 / Qt 6.8 / QML` · `Electron` · `C# WinForms` · `Chrome Extensions (MV3)` |
 | **VoIP, AI/ML & Media** | `Telnyx` · `Twilio` · `WebRTC` · `SIP / RTP / STUN` · `Baresip` · `FCM` · `OpenAI (GPT-4o / Vision)` · `Anthropic Claude` · `TensorFlow / Keras` · `Scikit-learn` · `Faster-Whisper` · `PyTorch` · `YOLO11` · `Json2Video` · `FFmpeg` · `PyMuPDF` |
-| **Scraping & Integrations** | `Puppeteer (Stealth)` · `Playwright` · `Scrapling` · `Stripe (3DS / Metering)` · `Meta Pixel & CAPI` · `WhatsApp Web/Business` · `Respond.io` · `Alpaca` · `Chatwoot` · `Zammad` · `Shopify Liquid` · `Salla / Zid / ZATCA` · `WooCommerce` |
+| **Scraping & Integrations** | `Puppeteer (Stealth)` · `Playwright` · `Scrapling` · `Stripe (3DS / Metering)` · `Meta Pixel & CAPI` · `WhatsApp Web/Business` · `Respond.io` · `Chatwoot` · `Zammad` · `Shopify Liquid` · `Salla / Zid / ZATCA` · `WooCommerce` |
 | **Data & DevOps** | `SQL Server` · `MySQL 8` · `PostgreSQL (pgvector)` · `MongoDB` · `Redis` · `SQLite (WAL)` · `Docker / Compose` · `Traefik (TLS)` · `Portainer` · `Nginx` · `Cloudflare R2 / Turnstile` · `AWS` · `Azure DevOps` · `GitHub Actions` |
 
 ---
