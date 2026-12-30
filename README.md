@@ -54,7 +54,7 @@ Multi-tenant cloud telephony suite with Telnyx Call Control, OpenAI voice agents
 <td width="50%" valign="top">
 
 ### [2. 🚗 Real-Time Auto Auction & Live Bidding](https://abdoabudeif.me)
-High-traffic vehicle auction platform with Stripe 3DS holds, GPT-4o Vision Title AI, regulatory compliance reporting, Node/Socket.IO + Puppeteer 9-gate live bidding, `.NET 9` R2 media sync & FastAPI/YOLO11 auction intelligence.
+High-traffic vehicle auction platform with Stripe 3DS holds, GPT-4o Vision Title AI, regulatory compliance reporting, Node/Socket.IO + Puppeteer multi-gate live bidding pipeline, `.NET 9` R2 media sync & FastAPI/YOLO11 auction intelligence.
 <br/><sub><code>Laravel 10</code> <code>Node.js</code> <code>Puppeteer</code> <code>.NET 9</code> <code>FastAPI</code></sub>
 
 </td>
@@ -70,7 +70,7 @@ Unified construction ops hub & multi-market React 19 SPA (regional ADU regulatio
 <td width="50%" valign="top">
 
 ### [4. 💅 Multi-Portal Service Booking Platform](https://abdoabudeif.me)
-Enterprise beauty & booking marketplace with a `.NET 10` Clean Architecture API (29 controllers, MediatR, SignalR), 3 React 18/TS portals (`Owner`, `Staff`, `SuperAdmin`), and an Expo React Native customer app with Zammad support.
+Enterprise beauty & booking marketplace with a `.NET 10` Clean Architecture API (MediatR, SignalR), 3 React 18/TS portals (`Owner`, `Staff`, `SuperAdmin`), and an Expo React Native customer app with Zammad support.
 <br/><sub><code>.NET 10</code> <code>MediatR</code> <code>React 18</code> <code>React Native</code> <code>SignalR</code></sub>
 
 </td>
@@ -170,7 +170,7 @@ flowchart LR
 | **Frontend & 3D** | `React 18/19` · `TypeScript` · `Angular` · `Next.js` · `Vite` · `Vue 3 / Inertia.js` · `Tailwind CSS` · `Redux Toolkit` · `Zustand` · `Blazor` · `Three.js / R3F` · `Leaflet` · `D3.js / Recharts` · `RTL / i18n` |
 | **Mobile & Desktop** | `React Native (Expo)` · `NativeWind` · `MMKV` · `Kotlin Android Services/JNI` · `Flutter / Dart` · `Hive` · `C++17 / Qt 6.8 / QML` · `Electron` · `C# WinForms` · `Chrome Extensions (MV3)` |
 | **VoIP, AI/ML & Media** | `Telnyx` · `Twilio` · `WebRTC` · `SIP / RTP / STUN` · `Baresip` · `FCM` · `OpenAI (GPT-4o / Vision)` · `Anthropic Claude` · `TensorFlow / Keras` · `Scikit-learn` · `Faster-Whisper` · `PyTorch` · `YOLO11` · `Json2Video` · `FFmpeg` · `PyMuPDF` |
-| **Scraping & Integrations** | `Puppeteer` · `Playwright` · `Scrapling` · `Stripe (3DS / Metering)` · `Meta Pixel & CAPI` · `WhatsApp Web/Business` · `Respond.io` · `Chatwoot` · `Zammad` · `Shopify Liquid` · `Salla / Zid / ZATCA` · `WooCommerce` |
+| **Scraping & Integrations** | `Puppeteer` · `Playwright` · `Stripe (3DS / Metering)` · `Meta Pixel & CAPI` · `WhatsApp Web/Business` · `Respond.io` · `Chatwoot` · `Zammad` · `Shopify Liquid` · `Salla / Zid / ZATCA` · `WooCommerce` |
 | **Data & DevOps** | `SQL Server` · `MySQL 8` · `PostgreSQL (pgvector)` · `MongoDB` · `Redis` · `SQLite (WAL)` · `Docker / Compose` · `Traefik (TLS)` · `Portainer` · `Nginx` · `Cloudflare R2 / Turnstile` · `AWS` · `Azure DevOps` · `GitHub Actions` |
 
 ---
